@@ -13,7 +13,7 @@
     "@astrojs/check": "^0.9.1",
     "@astrojs/tailwind": "^5.1.0",
     "@astrojs/vue": "^4.5.0",
-    "astro": "^4.12.3",
+    "astro": "^7.4.7",
     "chroma-js": "^2.6.0",
     "simple-hue-picker": "^0.2.0",
     "tailwindcss": "^3.4.7",
